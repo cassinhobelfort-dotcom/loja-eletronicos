@@ -1,6 +1,7 @@
-package br.com.senai.loja_eletronicos.repository;
+package br.com.senai.loja_eletronicos;
 
 import br.com.senai.loja_eletronicos.model.Produto;
+import br.com.senai.loja_eletronicos.repository.ProdutoRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;

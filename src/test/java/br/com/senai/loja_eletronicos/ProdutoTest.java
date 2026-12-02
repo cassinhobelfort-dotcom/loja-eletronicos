@@ -1,4 +1,6 @@
-package br.com.senai.loja_eletronicos.model;
+package br.com.senai.loja_eletronicos;
+
+import br.com.senai.loja_eletronicos.model.Produto;
 
 import org.junit.jupiter.api.Test;
 

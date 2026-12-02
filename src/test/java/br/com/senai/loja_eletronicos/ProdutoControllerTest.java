@@ -1,5 +1,6 @@
-package br.com.senai.loja_eletronicos.controller;
+package br.com.senai.loja_eletronicos;
 
+import br.com.senai.loja_eletronicos.controller.ProdutoController;
 import br.com.senai.loja_eletronicos.repository.ProdutoRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
